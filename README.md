@@ -1,2 +1,2 @@
 # burpsuite-only
-burpsuite offical release only
+burpsuite facts only
